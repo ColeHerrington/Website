@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" type="text/css">
+    <title>Home</title>
+</head>
+<body>
+    <header id="header">
+        <p id="hello">Hello.</p>
+        <nav id="nav-bar">
+            <button class="nav-button">Reviews</button>
+            <button class="nav-button">Writing</button>
+            <button class="nav-button">Misc</button>
+        </nav>
+        <div class="menu-button" onclick="menuBar(this)">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+        </div>
+    </header>
+    <nav class="hidden-nav-bar">
+        <button class="vertical-nav-button">Reviews</button>
+        <button class="vertical-nav-button">Writing</button>
+        <button class="vertical-nav-button">Misc</button>
+    </nav>
+
+    <article id="body-wrapper">
+        <div id="body">
+            <p id="body-content">
+                My name is Cole.<br>
+                I want to work on writing & other creative endeavors.<br>
+                So I made this website.
+            </p>
+        </div>
+    </article>
+
+    <script>
+        function menuBar(x) {
+            x.classList.toggle("exit-button");
+            const navBar = document.querySelector(".hidden-nav-bar")
+            navBar.classList.toggle("expanded-nav-bar")
+        }
+    </script>
+</body>
+</html>
